@@ -1,0 +1,14 @@
+$: note("0 2 4 7 9 11 14 16")
+  .scale("<C3:major E3:major A2:minor>")
+  .sound("piano, supersaw:.8")
+  .adsr("0.1: 0.4: 0.4: 0.4")
+
+$: note("<4 2 -2 7 9 0>")
+  .scale("C2:major")
+  .sound("gm_sitar, gm_synth_bass_2:.8:0.8")
+  .rel("1")
+ 
+
+$: note("[0 [4 4 4]]!2")
+  .scale("<C3:major E3:major A2:minor>")
+  .sound("gm_lead_1_square")
